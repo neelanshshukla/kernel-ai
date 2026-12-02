@@ -4,7 +4,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-client = Groq(api_key=os.getenv("GROQ_API_KEY")) // GROQ ke client ko initialize karte hain
+client = Groq(api_key=os.getenv("GROQ_API_KEY"))  # GROQ ke client ko initialize karte hain
 
 def generate_code(user_prompt):
 

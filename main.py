@@ -1,7 +1,7 @@
 from agent import generate_code
 
 def main():
-    print("\n#########################################")
+    print("\n########################################")
     print("KERNEL - Code Generator (CLI)")
 
     user_prompt = input("What do you want to build today?\n> ")
@@ -16,6 +16,8 @@ def main():
     print(code_result)
     print("\n")
 
- 
+    input("Press Enter to exit...")
+
+
 if __name__ == "__main__":
     main()

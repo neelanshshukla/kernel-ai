@@ -5,7 +5,7 @@ a = Analysis(
     ['main.py'],
     pathex=[],
     binaries=[],
-    datas=[],
+    datas=[('agent.py', '.')],
     hiddenimports=[],
     hookspath=[],
     hooksconfig={},
