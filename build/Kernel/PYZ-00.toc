@@ -1,4 +1,4 @@
-('C:\\Users\\neela\\OneDrive\\Desktop\\CODE_PLACE\\kernal-ai\\build\\Kernel\\PYZ-00.pyz',
+('C:\\Users\\neela\\OneDrive\\Desktop\\APPS\\kernal-ai\\build\\Kernel\\PYZ-00.pyz',
  [('__future__',
    'C:\\Program '
    'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\\Lib\\__future__.py',
@@ -154,7 +154,7 @@
    'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\\Lib\\_threading_local.py',
    'PYMODULE'),
   ('agent',
-   'C:\\Users\\neela\\OneDrive\\Desktop\\CODE_PLACE\\kernal-ai\\agent.py',
+   'C:\\Users\\neela\\OneDrive\\Desktop\\APPS\\kernal-ai\\agent.py',
    'PYMODULE'),
   ('annotated_types',
    'C:\\Users\\neela\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\annotated_types\\__init__.py',
